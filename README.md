@@ -7,7 +7,7 @@
 
 # gold-402
 
-> The gold standard for x402 resources. **<!--COUNT:START-->654<!--COUNT:END--> curated entries** — paid endpoints probed for a live 402 before listing, libraries and repos checked for real activity, and the whole shelf re-knocked every night with the result dated. No filler. Entries that stop answering move to [DEPARTURES.md](DEPARTURES.md) and keep getting knocked.
+> The gold standard for x402 resources. **<!--COUNT:START-->796<!--COUNT:END--> curated entries** — paid endpoints probed for a live 402 before listing, libraries and repos checked for real activity, and the whole shelf re-knocked every night with the result dated. No filler. Entries that stop answering move to [DEPARTURES.md](DEPARTURES.md) and keep getting knocked.
 
 [![GitHub stars](https://img.shields.io/github/stars/Haustorium12/gold-402?style=social)](https://github.com/Haustorium12/gold-402)
 [![Last Commit](https://img.shields.io/github/last-commit/Haustorium12/gold-402)](https://github.com/Haustorium12/gold-402/commits/main)
@@ -24,7 +24,7 @@ gold-402 is small on purpose. A person reads every entry before it goes on the l
 
 ## The Directory
 
-The product. <!--COUNT:START-->654<!--COUNT:END--> entries across <!--SHELVES:START-->17<!--SHELVES:END--> shelves, in [`directory/`](directory/).
+The product. <!--COUNT:START-->796<!--COUNT:END--> entries across <!--SHELVES:START-->17<!--SHELVES:END--> shelves, in [`directory/`](directory/). Every service is knocked at review and every night; libraries are checked that they're reachable.
 
 | Shelf | What's on it |
 |---|---|
@@ -91,25 +91,25 @@ We index that world too, including surfaces no English-language directory carrie
 
 ## Featured This Month
 
-[![24K Featured](https://img.shields.io/badge/24K_Featured-2026--10-C0C0C0?style=plastic)](FEATURED.md)
+[![24K Featured](https://img.shields.io/badge/24K_Featured-2026--12-C0C0C0?style=plastic)](FEATURED.md)
 
-**October 2026 — one pick per shelf.** Each shelf opens with its pick and the write-up. Selection is the maintainers' judgment: well-built, actively used, worth a second look. A shelf with no pick that clears the bar runs empty — the empty slot is also a verdict.
+**December 2026 — one pick per shelf.** Each shelf opens with its pick and the write-up. Selection is the maintainers' judgment: well-built, actively used, worth a second look. A shelf with no pick that clears the bar runs empty — the empty slot is also a verdict.
 
-| Shelf | October pick |
+| Shelf | December pick |
 |---|---|
-| APIs & Services | [crosscheck accept](https://crosscheckapi.com/v1/accept) |
-| MCP Servers | [Base toolbox](https://basetoolbox.cartonpliant.workers.dev/.well-known/mcp.json) |
-| SDKs & Libraries | [x402-dotnet](https://github.com/michielpost/x402-dotnet) |
-| Facilitators | [ArisPay](https://facilitator.arispay.app) |
-| Frameworks | [x402-rails](https://github.com/quiknode-labs/x402-rails) |
-| Tools | [ToolMeter](https://snappedai.com/toolmeter/) |
-| Security | [ICME Labs](https://docs.icme.io) |
-| Ecosystem | [Bermuda](https://www.bermudabay.xyz) |
-| The Global Agent Economy | [Beckn Protocol](https://github.com/ONDC-Official) |
-| Learning | [How x402 paid links work (Payfirst)](https://www.payfirst.app/guides/x402-paid-links) |
-| Community | [Dev.to #x402](https://dev.to/t/x402) |
-| Market Data | [Dune Analytics x402](https://dune.com/x402) |
-| Aggregators & Proxies | [x402-list](https://x402-list.com) |
+| APIs & Services | [Bosco Labs](https://api.boscolabs.dev/.well-known/x402) |
+| MCP Servers | — |
+| SDKs & Libraries | [r402](https://github.com/qntx/r402) |
+| Facilitators | [OpenZeppelin Relayer x402 Plugin](https://github.com/openzeppelin/relayer-plugin-x402-facilitator) |
+| Frameworks | — |
+| Tools | [x402-proxy](https://github.com/cascade-protocol/x402-proxy) |
+| Security | — |
+| Ecosystem | — |
+| The Global Agent Economy | — |
+| Learning | — |
+| Community | — |
+| Market Data | — |
+| Aggregators & Proxies | — |
 
 [Past features →](FEATURED.md)
 

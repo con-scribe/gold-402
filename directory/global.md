@@ -6,9 +6,6 @@ Agent infrastructure and machine-payment rails by continent. Platforms, protocol
 
 ---
 
-> ★ **Featured — October 2026: [Beckn Protocol](https://github.com/ONDC-Official)**
-> The open protocol underneath India's ONDC network. Its signing specification carries no human-verification requirement, which makes an agent buyer app protocol-legal today — gated by network-registry onboarding, not by the spec.
-
 > **gold-402 note:** This shelf exists because we checked and found our own map was drawn in one language.
 >
 > x402 is a US-governed rail: USDC, Base, dollar-denominated, crypto-native. It is not the only answer to machine-to-machine payment, and outside the West it is not the answer being used. China solved delegated agent authorization on existing rails. India solved it with regulated, human-signed mandates that agents execute inside a cap. Neither needed a blockchain, and both were running at scale while the x402 Foundation was weeks old.
@@ -25,12 +22,12 @@ Agent infrastructure and machine-payment rails by continent. Platforms, protocol
 
 - [Coze](https://www.coze.com) — ByteDance's agent-building platform ([coze.cn](https://www.coze.cn) for the domestic market). The one significant proprietary holdout on tooling standards — and it monetizes paid plugins *through* MCP rather than around it. Currently the only place we found anyone selling agent capabilities as a product.
 - [Dify](https://dify.ai) — Open-source platform for production agentic workflows, Chinese-origin with broad international adoption. Self-hostable or cloud. [Docs](https://docs.dify.ai).
-- [AgentScope](https://github.com/modelscope/agentscope) — Agent framework from the ModelScope team. Built around making agent runs observable and traceable rather than opaque.
+- [AgentScope](https://github.com/agentscope-ai/agentscope) — Agent framework from the ModelScope team. Built around making agent runs observable and traceable rather than opaque.
 
 ### China — Model & Tool Hubs
 
 - [ModelScope MCP Plaza](https://www.modelscope.cn/mcp) — Alibaba's MCP hub (魔搭社区), hosting free Streamable-HTTP servers for tools unreachable from Western registries: Amap, 12306 rail booking, DingTalk, Alipay subscription. Likely the largest MCP surface no English-language directory indexes.
-- [Gitee AI](https://ai.gitee.com/docs/integrations/mcp) — MCP integration on China's dominant code-hosting platform. The Gitee ecosystem is substantially invisible from GitHub-centred tooling.
+- [Gitee AI](https://moark.com/docs/integrations/mcp) — MCP integration on China's dominant code-hosting platform. The Gitee ecosystem is substantially invisible from GitHub-centred tooling.
 - [Zhipu Open Platform](https://open.bigmodel.cn) — GLM model API platform with an agent and tool layer.
 - [Aliyun Bailian](https://www.aliyun.com/product/bailian) — Alibaba's model platform. MCP-compatible, with a free evaluation tier.
 - [Baidu AI Cloud](https://ai.baidu.com) — Baidu's model and agent platform. Publishes official MCP servers, including Baidu Maps.

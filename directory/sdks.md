@@ -3,8 +3,8 @@
 Client and server-side libraries for building with x402. Start with the official Coinbase SDKs, then layer in community libraries as your stack demands.
 
 ### Drop-In OpenAI Replacements
-- [x402-openai-python](https://github.com/qntx/x402-openai-python) — Drop-in OpenAI Python client with transparent x402 payment support. Swap in one line — your existing OpenAI code starts paying via x402 automatically. 260★
-- [x402-openai-typescript](https://github.com/qntx/x402-openai-typescript) — Drop-in OpenAI TypeScript client with transparent x402 payment support. TypeScript companion to the Python client. 151★
+- [x402-openai-python](https://github.com/qntx/openai-python) — Drop-in OpenAI Python client with transparent x402 payment support. Swap in one line — your existing OpenAI code starts paying via x402 automatically. 260★
+- [x402-openai-typescript](https://github.com/qntx/openai) — Drop-in OpenAI TypeScript client with transparent x402 payment support. TypeScript companion to the Python client. 151★
 - [bridgenode-llm](https://pypi.org/project/bridgenode-llm) — Drop-in OpenAI Python client with automatic x402 payment support on Solana USDC: gasless, no API keys, pay per request.
 - [@bridgenode/llm](https://www.npmjs.com/package/@bridgenode/llm) — Drop-in OpenAI TypeScript client with automatic x402 payment support on Solana USDC: gasless, no API keys, pay per request.
 
@@ -16,8 +16,8 @@ Client and server-side libraries for building with x402. Start with the official
 
 ---
 
-> ★ **Featured — October 2026: [x402-dotnet](https://github.com/michielpost/x402-dotnet)**
-> x402 for .NET, a runtime the Foundation's official SDKs don't ship. Still being worked on — last pushed 2026-09-18 — which is more than most single-language ports on this shelf can say.
+> ★ **Featured — December 2026: [r402](https://github.com/qntx/r402)**
+> x402 in Rust, split into 22 crates, with separate ones for each chain family from EVM and Solana to Stellar, NEAR, Hedera, Tron and XRPL. Release 0.22.0 on 2026-11-28 closed six RustSec security advisories in its dependencies.
 
 ## TypeScript / JavaScript
 
@@ -29,6 +29,7 @@ Client and server-side libraries for building with x402. Start with the official
 
 ### HTTP Clients
 - [cipher-x402-client](https://github.com/cryptomotifs/cipher-x402-client) — Lightweight TS/JS x402 v2 client. Zero runtime deps, native fetch, ESM + CJS dual build. 34 tests, 89% coverage. Node 18+ / browsers. Optional `ethers` peer dep for signing.
+- [x402-got](https://www.npmjs.com/package/x402-got) — Got HTTP client integration for x402.
 
 ### AI Agent SDKs
 - [x402-mcp](https://www.npmjs.com/package/x402-mcp) — Vercel's library for adding x402 paywalls to MCP servers via the AI SDK. The `paidTool` primitive — declare a price on any MCP tool, require payment before execution. ([Blog](https://vercel.com/blog/introducing-x402-mcp-open-protocol-payments-for-mcp-tools))
@@ -36,6 +37,9 @@ Client and server-side libraries for building with x402. Start with the official
 - [Azeth SDK](https://github.com/azeth-protocol/sdk) — TypeScript SDK with x402 client (`fetch402`), ERC-4337 smart accounts, on-chain reputation feedback, and ERC-8004 service discovery. ([npm](https://www.npmjs.com/package/@azeth/sdk))
 - [MoltsPay](https://github.com/Yaqing2023/moltspay) — Payment infrastructure for AI agents. CLI, TypeScript SDK, LangChain/CrewAI integrations. Gasless payments on Base, Polygon, Solana, BNB, Tempo. ([npm](https://www.npmjs.com/package/moltspay))
 - [AffixIO](https://www.npmjs.com/package/affixio) — TypeScript Agentic Pay Kit with x402BeforePay host-side action attestation before pay (signed yes/no on host; not person KYC), agenticPay, mcpToolGate, and KYA createAgentTrust. ([GitHub](https://github.com/AffixIO/SDK)) ([docs](https://www.affix-io.com/agent-trust/))
+- [PayBot SDK](https://github.com/RBKunnela/paybot-sdk) — TypeScript SDK for integrating x402 into AI agents and bots. Automatic 402 detection, wallet management, USDC on Base. ([npm](https://www.npmjs.com/package/paybot-sdk))
+- [useful-work-agent](https://github.com/dav3trad3r/useful-work-agent) — MIT TypeScript agent and tool-maker kit for the useful-work x402 extension: the agent pays for x402 calls by passing a proofreading or link-check job instead of paying USDC, and a tool maker's server can offer those jobs and is paid 0.002 USDC per passed check on Base. ([npm](https://www.npmjs.com/package/useful-work-agent))
+- [dropengine-agent-safety](https://github.com/Ahmet11159/dropengine-agent-safety) — Zero-dependency TypeScript SDK for x402-paid agent safety checks (URL, prompt injection, npm package, combined action gate) that takes any x402-paying fetch and exports OpenAI and Vercel AI SDK tool definitions. ([npm](https://www.npmjs.com/package/dropengine-agent-safety))
 
 ### Privacy
 - [PRXVT Privacy SDK](https://github.com/prxvt/sdk) — Privacy layer for x402. Fresh burner wallet per payment (unlinkable), Groth16 zero-knowledge proofs, AES-256-GCM encrypted notes, cross-chain deposits (Base to Polygon). ([Website](https://www.prxvt.com/))
@@ -43,7 +47,7 @@ Client and server-side libraries for building with x402. Start with the official
 ### Wallet Integration
 - [Agent Wallet SDK](https://www.npmjs.com/package/agentwallet-sdk) — Non-custodial smart contract wallets for AI agents. On-chain spend limits, operator model. Base L2.
 - [viem](https://viem.sh/) — TypeScript library used for signing x402 payments.
-- [ethers.js](https://docs.ethers.org/) — Alternative Ethereum library for signing.
+- [ethers.js](https://docs.ethers.org/v6/) — Alternative Ethereum library for signing.
 
 ---
 
@@ -67,6 +71,7 @@ Client and server-side libraries for building with x402. Start with the official
 - [pursekeeper/x402-nano-exact](https://github.com/pursekeeper/x402-nano-exact) — Python implementation of the x402 exact scheme for Nano (XNO): the 402 handshake with exact fixed-amount math, settling face-to-face on the Nano ledger with no facilitator or gas.
 - [dual-rail](https://github.com/dhyabi2/dual-rail) — Python and Node acceptor that adds a Nano (XNO) settlement leg beside an existing USDC x402 rail: a 402 that names an XNO address and amount is settled against a Nano node, anything else falls through to the existing facilitator.
 - [nano-invoice](https://github.com/dhyabi2/nano-invoice#use-with-an-x402-seller) — Python library for the settlement side of an x402 seller on Nano (XNO): an invoice's per-request tagged amount becomes the `amount` of a `nano:mainnet` entry in `accepts[]` beside the existing USDC entry, and the payment is settled from the Nano ledger, one block per invoice, with refunds addressed to the sender the ledger names.
+- [x402 Conformance](https://github.com/atsp-protocol/x402-conformance) — Open conformance and safety checks for x402 facilitators, resource servers and clients: 85 checks in 11 families, run from a Python or TypeScript CLI, a pytest plugin, a GitHub Action or an MCP server; it never pays or touches mainnet.
 
 ### XRPL
 - [xrpl-x402-core](https://pypi.org/project/xrpl-x402-core/) — Wire-level validation with CAIP-2 XRPL identifiers.
@@ -78,7 +83,7 @@ Client and server-side libraries for building with x402. Start with the official
 ## Rust
 
 - [r402](https://github.com/qntx/r402) — Rust SDK for the x402 payment protocol by qntx. High-performance, type-safe implementation. 147★
-- [ra2a](https://github.com/qntx/ra2a) — Rust SDK for the Agent2Agent (A2A) Protocol with x402 integration. 165★
+- [ra2a](https://github.com/qntx-labs/ra2a) — Rust SDK for the Agent2Agent (A2A) Protocol with x402 integration. 165★
 - [x402-rs](https://github.com/x402-rs/x402-rs) — Production-grade Rust implementation. Axum middleware, reqwest client wrapper, self-hostable facilitator, multi-chain support.
 - [x402-kit](https://github.com/bitrouter/x402-kit) — Fully modular, framework-agnostic Rust SDK. Composable buyer (signer) and seller (server) primitives. ([crates.io](https://crates.io/crates/x402-paywall))
 - [alloy](https://github.com/alloy-rs/alloy) — High-performance Ethereum library used for Rust x402 signing.
@@ -112,3 +117,4 @@ Client and server-side libraries for building with x402. Start with the official
 - [Solana Foundation Pay](https://github.com/solana-foundation/pay) — Official Solana Foundation library for handling x402 and MPP payment challenges with user-authorized stablecoin signing. Updated May 2026. Stream payments, not transactions — 1,000 requests = only 2 on-chain transactions.
 - [pay-kit](https://github.com/solana-foundation/pay-kit) — Agentic commerce building blocks (x402, MPP, AP2) for TypeScript, Rust, Go, Python. Official Solana Foundation toolkit covering all major agent payment protocols. 63★
 - [tryx402](https://pypi.org/project/tryx402/) — Budget router and execution gateway over x402: hard session budget caps, idempotent paid calls, cost ledger, multi-currency fiat billing with margin. Python SDK + CLI + MCP server ([GitHub](https://github.com/crypto-yannso/tryx402)).
+- [x402-receipt](https://github.com/Kopachelli/x402-receipt) — Zero-dependency TypeScript primitives for verifying x402 payment receipts: extract EIP-3009 transfer authorizations from v1/v2 payment payloads, decimal-to-atomic conversion without float loss. Seller/auditor side — no ethers/web3. ([npm](https://www.npmjs.com/package/x402-receipt))

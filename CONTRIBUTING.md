@@ -46,9 +46,13 @@ For a **service** — an API, MCP server, facilitator, or anything with a live e
 - **An agent can actually reach it.** Give us the URL where the 402 lives — the endpoint itself, or a `/.well-known/x402` manifest that points at it. Not a homepage that a person has to read their way out of.
 - **A working example request**, if your endpoint needs parameters. A method and a minimal body is plenty: `POST /v1/quote  {"symbol":"BTC"}`. If a caller has to guess the shape, they can't buy from you.
 
-For a **library, framework, or learning/community resource** with no payable endpoint of its own: it must be publicly accessible (live URL or public repo), demonstrably x402-specific, active within roughly the last twelve months, and described in one factual line.
+For a **library, framework, or learning/community resource** with no payable endpoint of its own: it must be publicly accessible (live URL or public repo), demonstrably x402-specific, with a commit or release in the last 12 months (an older resource that still matters, such as a finished spec, needs a maintainer's exception written on its PR), and described in one factual line.
 
-We probe every submitted endpoint before merging. Anything that fails gets a friendly note explaining what to fix — never a silent rejection. Fix it and resubmit.
+**The door you name stays on file.** The `URL:` line and any `Example:` in your PR aren't only for the check before merge — we keep them and use them in the nightly knock, so a listing link that a bot can't read isn't mistaken for a dead service. If your endpoint moves, open a PR with the new one.
+
+**Optional, for people:** your website, and one line on who you are. Like contact, it's never required and no entry is rejected without it — and like everything in a PR description, it's public.
+
+We probe every submitted endpoint before merging. Every submission that fails gets a comment saying what failed and how to fix it — never a silent rejection. Fix it and resubmit.
 
 **Why we ask for the last two.** An agent can only pay for what it can find and call. A homepage isn't a door, and an undocumented request shape is a locked one. So we ask for the door, and the shape of the knock.
 
@@ -72,7 +76,7 @@ Anything you like goes there — an email, an X or Telegram handle, a Discord, a
 
 **What we never do with it:** no newsletter, no announcements, no marketing, no "we thought you'd be interested in", no selling it, no sharing it, no passing it to anyone else for any reason. It is not a mailing list and it will never become one.
 
-**Where it lives.** In the pull request description — **not in your directory entry.** Public markdown gets scraped by address harvesters within days, and we're not going to be the reason your inbox fills up. We keep it privately and only while your entry is listed. Ask us to delete it and we will, and your listing is unaffected.
+**Where it lives.** In the pull request description, not in your directory entry. **This repository is public, so anyone can read a pull request description, and GitHub keeps its edit history.** Only put a contact there that you're comfortable having public: a project address, a handle, or a contact form, not a personal inbox. If you'd rather not share one at all, leave it out and we'll open an issue on your repo instead.
 
 **Where this breaks, honestly.** A lot of entries are a bare endpoint with no repo. For those we have no way to reach anyone, and a dead endpoint just moves to departures. That's the gap this line exists to close, one entry at a time.
 
@@ -82,19 +86,30 @@ gold-402 has **no stamp and no tiers.** There was a single-tier mark — "listed
 
 Every entry now carries the finding rather than a mark:
 
-- **A date** — the endpoint answered an HTTP 402 when we knocked it, on that day. The submission gate checks it, a maintainer confirms before merge, and a sweep re-knocks and writes a dated result.
+- **A date** — the endpoint answered an HTTP 402 when we knocked it, on that day. The submission gate checks it, a maintainer confirms before merge, and a sweep re-knocks every listed endpoint every night and writes a dated result.
 - **"listed — no knock receipt"** — a human read it; we hold no dated knock and will not backfill one.
 - **"listed — no endpoint to knock"** — libraries, guides, wallets, clients, community resources. Nothing here answers a 402 because that is not what these things do.
 
 That is the whole claim. It is **not** an audit of the provider, a guarantee of uptime, a promise that any given call will succeed, or a delivery test — we have not paid these services and graded what came back.
 
+**When a claim doesn't reproduce.** If your description says something our knock can't confirm — a price, a chain, a feature — we don't quietly rewrite it. We send it back to you once to fix, or it ships exactly as you wrote it with what we saw noted on the pull request. Changing your words is never something we do on our own.
+
+You keep your line true; we check it.
+
+## When a service stops answering
+
+A listing that fails our knock on two different days isn't deleted. It moves to departures with the date it first failed, and the site shows a running count — "no answer for N days" — from that date. If it comes back, it's restored and the record shows it returned. The dates are the point: they're how a reader can tell a service that's been solid for months from one that came back yesterday.
+
 ## One entry per service (multiple services welcome)
 
 The unit of a listing is the **service**, not the provider.
 
-- **Different services from the same provider are each welcome** — one entry each, in the section each belongs to. A provider running, say, a code-review API and an image-generation API gets two entries, because a builder searching for one won't find it buried inside the other.
-- **The same service listed twice is a duplicate** — that's the thing we don't take. One endpoint cross-posted into several categories to look bigger is what to avoid; each service has one home, its primary category.
-- **Prefer one entry per pull request.** It keeps diffs clean and lets us verify and merge each independently. But a PR with several genuinely distinct, valid entries is fine — we may split it across commits on merge.
+- **Different services from the same provider are each welcome**: one entry each, in the section each belongs to.
+- **A separate service is one a builder would search for on its own.** Routes of one API share one line: `/audit`, `/links` and `/quote` on the same host are one service, with their prices in that line.
+- **A wrapper is its own entry when it speaks a different protocol**, such as an MCP server over a provider's HTTP APIs. Its line says what it wraps and links the wrapper's own address, not the upstream one.
+- **The same service listed twice is a duplicate.** That's the thing we don't take.
+- **Listings paid to the same wallet are shown together.** When two or more listings name the same payTo address in their 402 answers, each listing's page on 24klabs.ai says so and links the others. It covers listings that answer 402 to a plain request, and the page shows the date it was read.
+- **Prefer one entry per pull request.** A PR with several genuinely distinct, valid entries is fine.
 
 ## Entry Format
 
@@ -124,7 +139,7 @@ The unit of a listing is the **service**, not the provider.
 
    Endpoints without an `Example:` line are probed with `{}` (existing behavior).
 
-6. **Optionally, tell us how to reach you** — add a `Contact:` line to the PR description:
+6. **Optionally, tell us how to reach you** — add a `Contact:` line to the PR description. It's public, so use an address you don't mind being seen:
 
    ```
    Contact: you@example.com
@@ -134,13 +149,14 @@ The unit of a listing is the **service**, not the provider.
 
 ## Featured
 
-On the 1st of each month the maintainers select one **Featured** pick per shelf, shown at the top of each shelf and indexed in the README, with past slates archived in [FEATURED.md](FEATURED.md). Featured is an editorial pick — a judgment that something is well-built, actively used, and worth a second look, with a preference for excellent work that hasn't already had wide coverage. A shelf with no entry that clears the bar runs empty that month; the empty slot is also a verdict. Featured is the one editorial mark gold-402 carries, and it is always awarded by the maintainers, never requested onto your own entry.
+On the 1st of each month the maintainers select one **Featured** pick per shelf, shown at the top of each shelf and indexed in the README, with past slates archived in [FEATURED.md](FEATURED.md). Featured is an editorial pick — a judgment that something is well-built, actively used, and worth a second look, with a preference for excellent work that hasn't already had wide coverage. A shelf with no entry that clears the bar runs empty that month; the empty slot is also a verdict. Featured is the one editorial mark gold-402 carries, and it is always awarded by the maintainers, never requested onto your own entry, and never sold.
 
 ## Maintenance
 
 - **Weekly** — refresh **New This Week** (the week's additions).
 - **Monthly** — rotate the Featured slate (one pick per shelf) and archive the previous month to `FEATURED.md`.
-- **Ongoing** — probe listed endpoints for liveness, move dead entries to departures, and scan the ecosystem for new entries worth adding.
+- **Nightly** — knock every listed endpoint and move dead entries to departures.
+- **Ongoing** — scan the ecosystem for new entries worth adding.
 
 ---
 

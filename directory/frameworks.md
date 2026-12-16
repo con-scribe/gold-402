@@ -4,16 +4,12 @@ Server-side integrations for accepting x402 payments, and agent frameworks with 
 
 ---
 
-> ★ **Featured — October 2026: [x402-rails](https://github.com/quiknode-labs/x402-rails)**
-> QuickNode Labs' official Rails integration. If your API already lives in a Rails app, this is the shortest path to answering with a 402 — no new service to stand up beside it.
-
 ## Node.js / TypeScript
 
 ### Multi-Framework
 - [machi](https://github.com/qntx/machi) — Agent behavior that compiles. x402-native agent execution framework with payment primitives baked in. 562★
 - [aixyz](https://github.com/agentlyhq/aixyz) — Next.js-like framework for building payment-native AI agents. Bootstrap agents that pay and receive via x402 out of the box. 81★
 - [x402-gateway-template](https://github.com/azep-ninja/x402-gateway-template) — Production-ready x402 gateway template. Widely referenced starting point for new x402 server deployments. 94★
-- [monapi](https://monapi.dev) — One-line API monetization SDK. Wraps x402 setup into a single function call. Express, Next.js, and MCP support. Per-route pricing, Base/Arbitrum/Polygon, gas-free agent payments via EIP-3009. ([npm](https://www.npmjs.com/package/@monapi/sdk)) ([GitHub](https://github.com/DenisTheM/monapi))
 
 ### Express / Hono
 - [@moltrust/x402](https://www.npmjs.com/package/@moltrust/x402) — Trust score middleware for x402 endpoints. One line: `app.use(requireScore({ minScore: 60 }))`. Extracts paying wallet from X-Payment header, looks up MolTrust trust score, blocks agents below threshold with 403. Zero dependencies. ([GitHub](https://github.com/MoltyCel/moltrust-x402))
@@ -26,6 +22,8 @@ Server-side integrations for accepting x402 payments, and agent frameworks with 
 ### API Gateways
 - [Zuplo x402](https://zuplo.com/blog/mcp-api-payments-with-x402) — API gateway with x402 paywalls. Add pay-per-request monetization to any API or MCP server. Sub-cent transaction fees on Base and Solana. ([Docs](https://zuplo.com/docs/articles/monetization))
 - [Agent Commerce Gateway](https://github.com/devlab-group/agent-commerce) — Self-hosted, non-custodial TypeScript gateway that puts x402 v2 payments in front of an existing HTTP API and serves it to agents over HTTP, MCP and A2A.
+- [Payzum x402](https://payzum.com/x402/) — Hosted no-code x402 proxy that puts a per-call USDC price on Base in front of an existing HTTP API, verifies payment through an external facilitator (currently Coinbase's) and forwards the paid call to the origin with its stored API credential. ([Docs](https://merchant.payzum.com/docs/agents/x402-overview))
+- [Radius Merchant Console](https://app.radiustech.xyz) — Console for configuring policies and x402 pricing for API endpoints, with a seller SDK that enforces the published policy. [Documentation](https://docs.radiustech.xyz/merchant-console).
 
 ---
 
@@ -33,14 +31,6 @@ Server-side integrations for accepting x402 payments, and agent frameworks with 
 
 ### FastAPI
 - [FastAPI example](https://github.com/x402-foundation/x402/tree/main/examples/python) — Official complete FastAPI implementation with x402 payment middleware.
-
----
-
-## Rust
-
-### Axum
-- [x402-axum](https://crates.io/crates/x402-axum) — Axum web framework integration (part of [x402-rs](https://github.com/x402-rs/x402-rs)).
-- [x402-reqwest](https://crates.io/crates/x402-reqwest) — Reqwest HTTP client wrapper (part of x402-rs).
 
 ---
 
@@ -83,8 +73,9 @@ Server-side integrations for accepting x402 payments, and agent frameworks with 
 - [use-agently](https://github.com/agentlyhq/use-agently) — Routing and settlement layer for AI agents. x402-native payment coordination for multi-agent workflows. 69★
 - [Vault-0](https://github.com/0-Vault/Vault-0) — Encrypted secret vault, agent monitor, and x402 wallet for OpenClaw. Handles 402 detection, EIP-3009 signing, policy-gated auto-settlement.
 - [Nevermined](https://nevermined.ai/blog/building-agentic-payments-with-nevermined-x402-a2a-and-ap2) — Integrated Visa Intelligent Commerce + x402 for autonomous AI agent commerce (April 9, 2026). Agents get delegated credit card spending authority with budget limits, per-purchase caps, merchant restrictions, time windows.
-- [Phidata Agents](https://github.com/phidatahq/phidata) — Multi-modal agents with x402 integration.
+- [Phidata Agents](https://github.com/agno-agi/agno) — Multi-modal agents with x402 integration.
 - [NEAR AI](https://near.ai) — Cross-chain agent settlements.
 - [World AgentKit](https://www.coindesk.com/tech/2026/03/17/sam-altman-s-world-teams-up-with-coinbase-to-prove-there-is-a-real-person-behind-every-ai-transaction) — Integrates World's WorldID biometric identity with x402. AI agents prove they act on behalf of a verified unique human during x402 transactions. 18M+ verified humans.
+- [dropengine-agentkit](https://github.com/Ahmet11159/dropengine-agentkit) — Coinbase AgentKit action provider that pays per call in USDC on Base via x402 from the agent's own wallet, with a per-call spend cap, for whale activity, transaction simulation, token security audit, wallet risk and a pre-action allow/deny gate. ([npm](https://www.npmjs.com/package/dropengine-agentkit))
 
 ---

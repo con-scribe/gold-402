@@ -4,9 +4,6 @@ On-chain analytics, live metrics, and growth timeline for the x402 ecosystem.
 
 ---
 
-> ★ **Featured — October 2026: [Dune Analytics x402](https://dune.com/x402)**
-> On-chain x402 metrics — volumes, chains, facilitator comparison, fees — built on Dune, where queries are public by default. After an outside audit found published volume for the same 30 days ranging from under $2M to $24M, a number you can re-run beats a number you're asked to trust.
-
 ## Market Overview (April 2026)
 
 | Metric               | Value         | Source                         |
@@ -33,11 +30,10 @@ On-chain analytics, live metrics, and growth timeline for the x402 ecosystem.
 
 - [agenteconomy.to](https://agenteconomy.to) — Real-time dashboard tracking the agentic economy across x402, ERC-8004, ERC-8183, and MPP protocols on 8 chains. Aggregated event counter, chain distribution, facilitator share, time-series charts. Refreshes every 6 hours.
 - [Dune Analytics x402](https://dune.com/x402) — Comprehensive on-chain metrics: transaction volumes, chain analytics, facilitator comparison, revenue/fee metrics.
-- [x402scan Explorer](https://x402scan.com) — Blockchain explorer for x402 payments. Transaction search, payment requirement inspection, settlement status.
-- [Valoria](https://x402.valoria.net/.well-known/x402) — x402 market intelligence. Revenue rankings, service analysis, pricing data across 90K+ indexed services and $148M+ tracked on-chain volume.
-- [CoinGecko x402 Category](https://coingecko.com/en/categories/x402) — Token tracking and market data. $180M+ tracked market cap, price charts, trading volumes, ecosystem token listings.
+- [x402scan Explorer](https://www.x402scan.com/) — Blockchain explorer for x402 payments. Transaction search, payment requirement inspection, settlement status.
 
 ---
+- [CoinGecko x402 Category](https://coingecko.com/en/categories/x402) — Token tracking and market data. $180M+ tracked market cap, price charts, trading volumes, ecosystem token listings.
 
 ## Enterprise Adoption
 

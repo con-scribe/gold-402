@@ -4,21 +4,18 @@ Tutorials, videos, articles, blog posts, and interactive learning tools for x402
 
 ---
 
-> ★ **Featured — October 2026: [How x402 paid links work (Payfirst)](https://www.payfirst.app/guides/x402-paid-links)**
-> The part most tutorials skip: what a buyer does when it can't tell whether settlement went through. x402 V2 headers, URL delivery and retry handling, written for the side that pays.
-
 ## Quick Start Guides
 
 - [x402-starter-kit](https://github.com/dabit3/x402-starter-kit) — Widely-referenced x402 starter kit by Nader Dabit. Full end-to-end example for getting a payment-gated API running quickly. 181★
 - [x402-ai-starter](https://github.com/vercel-labs/x402-ai-starter) — Vercel's official x402 AI starter template. Next.js + x402 + AI SDK. High-discoverability starting point for Vercel deployments. 74★
-- [5-Minute Quickstart for Sellers](https://docs.cdp.coinbase.com/x402/quickstart-for-sellers) — Official Coinbase guide. Accept your first x402 payment in minutes.
-- [Buyer/Client Setup](https://docs.cdp.coinbase.com/x402/quickstart-for-buyers) — Official guide for making automated x402 payments.
+- [5-Minute Quickstart for Sellers](https://docs.cdp.coinbase.com/x402/seller/quickstart) — Official Coinbase guide. Accept your first x402 payment in minutes.
+- [Buyer/Client Setup](https://docs.cdp.coinbase.com/x402/buyer/quickstart) — Official guide for making automated x402 payments.
 - [One-Line Integration](https://github.com/x402-foundation/x402/tree/main/examples) — Add payment middleware in a single line of code. Official examples repo.
 - [Base Sepolia Testnet Setup](https://docs.cdp.coinbase.com/x402/network-support) — Get test USDC and start testing without real money.
 - [Solana x402 Developer Guide](https://solana.com/developers/guides/getstarted/intro-to-x402) — Official Solana guide for getting started with x402 payments.
-- [BridgeNode Solana x402 Quickstart](https://github.com/bridgenode-ai/bridgenode-skill/blob/main/examples/README.md) — Step-by-step walkthrough that teaches the x402 payment flow on Solana: trigger the 402, sign a USDC transfer (fee-sponsored, no SOL needed), retry with PAYMENT-SIGNATURE, get the 200. Curl + TypeScript + Python examples, from first payment to SDK usage.
 
 ---
+- [BridgeNode Solana x402 Quickstart](https://github.com/bridgenode-ai/bridgenode-skill/blob/main/examples/README.md) — Step-by-step walkthrough that teaches the x402 payment flow on Solana: trigger the 402, sign a USDC transfer (fee-sponsored, no SOL needed), retry with PAYMENT-SIGNATURE, get the 200. Curl + TypeScript + Python examples, from first payment to SDK usage.
 
 ## Interactive Learning
 
@@ -30,7 +27,7 @@ Tutorials, videos, articles, blog posts, and interactive learning tools for x402
 
 ### Official
 - [Introducing x402](https://www.coinbase.com/developer-platform/discover/launches/x402) — Coinbase announcement post.
-- [x402 V2 Specification](https://www.x402.org/writing/x402-v2-launch) — Major protocol upgrade overview: standardized headers, CAIP-2 network identifiers, modular SDK architecture, Extensions framework.
+- [x402 V2 Specification](https://x402.org/x402-v2-launch/) — Major protocol upgrade overview: standardized headers, CAIP-2 network identifiers, modular SDK architecture, Extensions framework.
 - [Vercel: Introducing x402-mcp](https://vercel.com/blog/introducing-x402-mcp-open-protocol-payments-for-mcp-tools) — Open protocol payments for MCP tools using AI SDK and `paidTool` primitives.
 - [Polygon: Agentic Payments Infrastructure](https://polygon.technology/payments/agentic-payments) — Polygon's dedicated x402 agentic payments page.
 
@@ -43,7 +40,7 @@ Tutorials, videos, articles, blog posts, and interactive learning tools for x402
 - [HTX Ventures: x402 + ERC-8004 Research Report](https://coinzooma.com/htx-ventures-explores-x402-and-erc-8004-in-new-report-signaling-web3s-next-technical-inflection-point/) — Research report exploring x402 (value transfer) and ERC-8004 (trust/identity) as complementary Web3 infrastructure.
 - [DWF Labs: Inside x402](https://www.dwf-labs.com/research/inside-x402-how-a-forgotten-http-code-becomes-the-future-of-autonomous-payments) — Protocol mechanics, ecosystem adoption, real-world use cases.
 - [WorkOS: x402 vs Stripe MPP](https://workos.com/blog/x402-vs-stripe-mpp-how-to-choose-payment-infrastructure-for-ai-agents-and-mcp-tools-in-2026) — Comprehensive comparison for AI agents and MCP tools.
-- [How x402 paid links work (Payfirst)](https://www.payfirst.app/guides/x402-paid-links) — Guide to x402 V2 payment headers, URL delivery, buyer-client requirements, and retry handling when settlement is uncertain.
+- [Settlens payment-policy regression guide](https://settlens.com/blog/check-x402-payment-policy) — Reproduce five synthetic x402 V2 payment-policy decisions with a browser demo, curl and a Node.js CI runner without making payments.
 
 ### Use Case Articles
 - [The Agentic Economy](https://www.xpay.sh/resources/agentic-economy/intro/) — How autonomous agents are reshaping commerce, and where x402 fits in.
@@ -75,12 +72,12 @@ Tutorials, videos, articles, blog posts, and interactive learning tools for x402
 
 ## Reference Documentation
 
-- [Agent Skills](https://agentskills.io) — The open Skills format (CC-BY-4.0) with roughly 44 adopter clients including Codex, Gemini CLI and ByteDance TRAE. One artifact, every harness — the portability story MCP made for tools, applied to instructions.
+- [Agent Skills](https://agentskills.io/home) — The open Skills format (CC-BY-4.0) with roughly 44 adopter clients including Codex, Gemini CLI and ByteDance TRAE. One artifact, every harness — the portability story MCP made for tools, applied to instructions.
 - [x402 Protocol Specification](https://github.com/x402-foundation/x402) — Official open-source protocol implementation by Coinbase.
-- [Coinbase Developer Platform Docs](https://docs.cdp.coinbase.com/x402) — Complete implementation guide and API reference.
-- [x402 Whitepaper](https://x402.org/x402-whitepaper.pdf) — Technical deep dive into protocol architecture.
+- [Coinbase Developer Platform Docs](https://docs.cdp.coinbase.com/x402/welcome) — Complete implementation guide and API reference.
+- [x402 Whitepaper](https://x402.org/wp-content/uploads/sites/10/2026/06/x402-whitepaper.pdf) — Technical deep dive into protocol architecture.
 - [EIP-3009 TransferWithAuthorization](https://eips.ethereum.org/EIPS/eip-3009) — Gasless transfer standard used by x402.
-- [HTTP 402 Status Code](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402) — The long-dormant HTTP status code, now very much alive.
+- [HTTP 402 Status Code](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/402) — The long-dormant HTTP status code, now very much alive.
 
 ---
 

@@ -6,6 +6,48 @@ Selection criteria are documented in [CONTRIBUTING.md](CONTRIBUTING.md#24k-featu
 
 ---
 
+## December 2026 — The Slate
+
+One pick per shelf. MCP Servers, Frameworks, Security, Ecosystem, The Global Agent Economy, Learning, Community, Market Data and Aggregators & Proxies ran empty.
+
+**APIs & Services — [Bosco Labs](https://api.boscolabs.dev/.well-known/x402)**
+Thirty routes over official records: SEC filings, company registers in the UK, Denmark and Norway, EU and Dutch law, sanctions lists, FDA drug safety and US federal awards. A free planner turns a plain question into the exact calls it would make, with a price cap on each, before anything is charged. On 2026-12-02 it read "Is Rosneft on the EU sanctions list?" as one sanctions-screening call capped at $0.01.
+
+**SDKs & Libraries — [r402](https://github.com/qntx/r402)**
+x402 in Rust, split into 22 crates, with separate ones for each chain family from EVM and Solana to Stellar, NEAR, Hedera, Tron and XRPL. Release 0.22.0 on 2026-11-28 closed six RustSec security advisories in its dependencies.
+
+**Facilitators — [OpenZeppelin Relayer x402 Plugin](https://github.com/openzeppelin/relayer-plugin-x402-facilitator)**
+OpenZeppelin's plugin lets a Relayer you run act as an x402 facilitator, paying network fees for the payer; for now it settles on Stellar. Release 0.6.0 (2026-11-03) sends each settlement with an idempotency key, so a resend after a lost reply gets back the same transaction, and calls a settlement still unconfirmed at its deadline "not final" rather than failed.
+
+**Tools — [x402-proxy](https://github.com/cascade-protocol/x402-proxy)**
+It works like curl for paid APIs. When an answer comes back 402 it pays, streams the body to stdout and writes the payment details to stderr, so pipes stay clean; it speaks x402 and MPP and also runs as an MCP proxy for agents. npm counted 1,539 downloads from 2026-11-02 to 2026-12-01.
+
+---
+
+## November 2026 — The Slate
+
+One pick per shelf. MCP Servers, Security, Ecosystem, The Global Agent Economy, Community, Market Data and Aggregators & Proxies ran empty.
+
+**APIs & Services — [zaref](https://zaref.dev/.well-known/x402.json)**
+South African reference data as JSON: fuel prices, repo and prime rates, CPI, tax tables, VAT, tolls. Every answer carries its source URL and an effective date. The free public-holidays route, read 2026-11-18, lists the 4 November election-day holiday with its Gazette notice.
+
+**SDKs & Libraries — [pay-kit](https://github.com/solana-foundation/pay-kit)**
+The Solana Foundation's toolkit for putting a stablecoin paywall on an HTTP route, with source in nine languages: TypeScript, Rust, Go, Python, Ruby, PHP, Lua, Kotlin and Swift. Each has its own test files. Last commit 2026-11-09.
+
+**Facilitators — [Ultravioleta DAO](https://facilitator.ultravioletadao.xyz)**
+No key to point at it, and it publishes its own counts at /api/stats, failures included: on 2026-11-18 it showed 59,132 settled and 14,600 failed by its own records. Receipts are signed, with the public keys at /.well-known/receipt-keys.json.
+
+**Frameworks — [Agent Commerce Gateway](https://github.com/devlab-group/agent-commerce)**
+A self-hosted gateway that puts x402 in front of an HTTP API you already run and serves it over HTTP or MCP, with funds going straight to your wallet. It ships a doctor command and an adversarial-payment test among 184 test files. Release 2.7.2 landed 2026-11-14.
+
+**Tools — [Red Team Blue Team Agent Fabric](https://github.com/msaleme/red-team-blue-team-agent-fabric)**
+A security harness for agent endpoints that will not count a test as passed when the target never answered it. Its README says that against a v1 or v2 x402 server only 5 of its x402 probes grade and the rest report INCONCLUSIVE with a reason. Last commit 2026-11-11.
+
+**Learning — [Settlens payment-policy regression guide](https://settlens.com/blog/check-x402-payment-policy)**
+How to test x402 payment terms before a release: change the price or the recipient and watch the decision flip, with curl and no wallet. Published 2026-10-15. We ran its approved case and a doubled price on 2026-11-18 and got pay, then do_not_pay.
+
+---
+
 ## October 2026 — The Slate
 
 One pick per shelf.
